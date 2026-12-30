@@ -2,7 +2,7 @@
 
 Modelos 3D de uso livre (CC0), reduzidos e convertidos para GLB leve, para carregar em páginas com three.js.
 
-Todos vêm do [Poly Haven](https://polyhaven.com), licença [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Foram simplificados no Blender (menos triângulos, texturas de 512 a 1024 px em WebP) e a origem fica no centro da base, com a altura em Y.
+A maior parte vem do [Poly Haven](https://polyhaven.com), licença [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Dois vêm do [Sketchfab](https://sketchfab.com) e estão na segunda tabela, com autor e licença. Todos foram simplificados no Blender (menos triângulos, texturas de 512 a 1024 px em WebP) e a origem fica no centro da base, com a altura em Y.
 
 | Arquivo | Origem no Poly Haven |
 |---|---|
@@ -18,3 +18,12 @@ Todos vêm do [Poly Haven](https://polyhaven.com), licença [CC0 1.0](https://cr
 | objetos/cesto.glb | wicker_basket_01 |
 
 As texturas usam a extensão `EXT_texture_webp`.
+
+## Modelos do Sketchfab
+
+| Arquivo | Modelo original | Autor | Licença | O que mudou |
+|---|---|---|---|---|
+| moveis/sofa.glb | [Scandinavian Corner Sofa](https://sketchfab.com/3d-models/scandinavian-corner-sofa-e106818c22574e16aebbd7d2ce4d2599) | Stuffin3D.com | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | escala para 2,46 m, texturas em 1024 px |
+| moveis/cadeira.glb | [dining table](https://sketchfab.com/3d-models/dining-table-f852064a2ddb40419f7c764b3cfb0d3e) | Jelvehkar | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | só uma das cadeiras do conjunto, virada para a frente, escala para 0,80 m de altura, texturas em 1024 px |
+
+O modelo de licença CC BY exige crédito ao autor: quem usar `moveis/cadeira.glb` deve manter o nome do autor e o link acima.
