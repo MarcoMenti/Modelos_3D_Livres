@@ -30,4 +30,6 @@ As texturas usam a extensão `EXT_texture_webp`.
 | carros/impala.glb | [Chevrolet Impala 1967- supernatural](https://sketchfab.com/3d-models/chevrolet-impala-1967-supernatural-cb03ce730658410499f084c493f142bd) | Negrin | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | sem a placa de sombra do chão, ferrugem da textura pintada de preto, escala para 5,41 m, texturas em 1024 px |
 | carros/opala.glb | [Chevrolet Opala Diplomata Cupê](https://sketchfab.com/3d-models/chevrolet-opala-diplomata-cupe-f898c7719f204939b5a45aacbce732a5) | Ynklar | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | malha reduzida de 765 mil para 60 mil triângulos, lataria prata pintada de preto na textura, escala para 4,67 m |
 
+A pasta `moveis/leve/` traz o sofá, a cadeira e a cama dos mesmos autores e licenças, com menos triângulos e texturas de 512 px, para celular.
+
 Os modelos de licença CC BY exigem crédito ao autor: quem usar a cadeira, a cama ou os carros deve manter o nome do autor e o link acima.
