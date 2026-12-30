@@ -32,6 +32,6 @@ As texturas usam a extensão `EXT_texture_webp`.
 
 A pasta `moveis/leve/` traz o sofá, a cadeira e a cama dos mesmos autores e licenças, com texturas de 512 px, para celular.
 
-A pasta `ceu/` traz a foto 360 [Rural Asphalt Road](https://polyhaven.com/a/rural_asphalt_road), de Alexander Scholten (Poly Haven, CC0), recortada da faixa de -12 a +90 graus de altura, em 8192 e 4096 px de largura.
+A pasta `ceu/` traz a foto 360 [Rural Asphalt Road](https://polyhaven.com/a/rural_asphalt_road), de Alexander Scholten (Poly Haven, CC0), recortada da faixa de -12 a +90 graus de altura, em 8192 e 4096 px de largura. O arquivo `ceu/grama.webp` usa o desenho das folhas da textura [Sparse Grass](https://polyhaven.com/a/sparse_grass), de Amal Kumar (Poly Haven, CC0), repintado com os verdes do campo dessa foto.
 
 Os modelos de licença CC BY exigem crédito ao autor: quem usar a cadeira, a cama ou os carros deve manter o nome do autor e o link acima.
